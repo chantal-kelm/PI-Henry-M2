@@ -1,0 +1,17 @@
+[
+    {
+        "rag_output": {
+            "user_question": "cual es la politica de de credenciales y seguridad de accesos?",
+            "system_answer": "La política de recuperación de credenciales y seguridad de accesos establece que, en caso de pérdida, olvido o compromiso de las contraseñas de acceso, los usuarios deben activar de inmediato el protocolo de restablecimiento seguro. El procedimiento estándar exige ingresar al enlace \"Olvidé mi contraseña\" e introducir el identificador único de respuesta estipulados.",
+            "chunks_related": [
+                "POLÍTICAS INSTITUCIONALES, PROCEDIMIENTOS OPERATIVOS Y PREGUNTAS FRECUENTES (FAQ) DE LA PLATAFORMA DE SERVICIOS DIGITALES\n\nSECCIÓN 1: POLÍTICAS DE CUENTAS, REGISTRO Y ACCESO DE USUARIOS\n1.1 Procedimiento para la creación de cuentas corporativas e individuales\nCualquier usuario que desee acceder a las funcionalidades avanzadas de nuestra plataforma de servicios en la nube debe completar el formular",
+                "a veinticuatro horas hábiles antes de emitir las credenciales definitivas de acceso.\n\n1.2 Política de recuperación de credenciales y seguridad de accesos\nEn caso de pérdida, olvido o compromiso de las contraseñas de acceso, los usuarios deben activar de inmediato el protocolo de restablecimiento seguro. El procedimiento estándar exige ingresar al enlace \"Olvidé mi contraseña\" e introducir el identificador único de",
+                " de respuesta estipulados (SLA)\nLos incidentes y solicitudes de asistencia técnica reportados a través del canal oficial se clasifican en tres niveles críticos de severidad para garantizar una atención ordenada. La severidad alta aplica para caídas totales del sistema o corrupción de bases de datos críticas; el tiempo estimado para la primera respuesta técnica es de dos horas como máximo. La severidad media abarca mal funcionamiento de componentes cl"
+            ]
+        },
+        "evaluator_agent_report": {
+            "score": 8,
+            "reason": "La respuesta generada es precisa y se alinea con la política de recuperación de credenciales. Sin embargo, carece de detalles sobre la creación de cuentas y otros aspectos de seguridad que podrían ser relevantes."
+        }
+    }
+]
