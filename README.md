@@ -120,3 +120,5 @@ El sistema incluye un **Agente Evaluador Especializado** independiente que inter
 * **Salida Estructurada Forzada:** Mediante la configuración de la API de OpenAI (`response_format={"type": "json_object"}`), el agente evalúa los componentes y restringe su salida de forma obligatoria a un objeto JSON puro con dos claves estrictas:
   1. `score`: Un valor numérico entero del `0` al `10` que califica la fidelidad y precisión de la respuesta.
   2. `reason`: Un argumento de texto argumentativo (con una extensión mínima obligatoria de 50 caracteres) que justifica técnicamente el puntaje asignado.
+
+  ![alt text](image-2.png)
